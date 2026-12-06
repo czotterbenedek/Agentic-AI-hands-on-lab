@@ -2,6 +2,8 @@
 
 Hands-on laboratory curriculum for the MSc course *AI In Practice (2026)* at Budapest University of Technology and Economics (BME).
 
+**Repository**: [czotterbenedek/Agentic-AI-hands-on-lab](https://github.com/czotterbenedek/Agentic-AI-hands-on-lab)
+
 **Course objective**: Students build a production-grade **University Research Assistant** across five progressive modules—mastering tool execution, open protocols, persistent memory, multi-agent coordination, and automated evaluation.
 
 | Lab | Topic | What you build |
